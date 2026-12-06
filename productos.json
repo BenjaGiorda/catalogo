@@ -1,0 +1,908 @@
+[
+  {
+    "nombre": "Imperial croco",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 41000, "stock": 0, "fotos": ["fotos/productos/imperial-croco-negro-2.jpg","fotos/productos/imperial-croco-negro-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Imperial delux",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 33000, "stock": 2, "fotos": ["fotos/productos/imperial-delux-negro-2.jpg","fotos/productos/imperial-delux-negro-1.jpg"] },
+      { "nombre": "Borravino", "precio": 33000, "stock": 2, "fotos": ["fotos/productos/imperial-delux-borravino-2.jpg","fotos/productos/imperial-delux-borravino-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Torpedo doble corona",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 47000, "stock": 2, "fotos": ["fotos/productos/torpedo-doble-corona-negro-2.jpg","fotos/productos/torpedo-doble-corona-negro-1.jpg"] },
+      { "nombre": "Borravino", "precio": 47000, "stock": 1, "fotos": ["fotos/productos/torpedo-doble-corona-borravino-2.jpg","fotos/productos/torpedo-doble-corona-borravino-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Torpedo croco cincelado",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 43000, "stock": 2, "fotos": ["fotos/productos/torpedo-croco-cincelado-negro-2.jpg","fotos/productos/torpedo-croco-cincelado-negro-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Criollo gigante",
+    "categoria": "mates",
+    "precio": 40000,
+    "stock": 0,
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Ranchero",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Rosa", "precio": 37000, "stock": 1, "fotos": ["fotos/productos/ranchero-rosa-2.jpg","fotos/productos/ranchero-rosa-1.jpg"] },
+      { "nombre": "Blanco", "precio": 33000, "stock": 2, "fotos": ["fotos/productos/ranchero-blanco-2.jpg","fotos/productos/ranchero-blanco-1.jpg"] },
+      { "nombre": "Negro", "precio": 33000, "stock": 2, "fotos": ["fotos/productos/ranchero-negro-2.jpg","fotos/productos/ranchero-negro-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Torpedo uruguayo cobre",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 70000, "stock": 2, "fotos": ["fotos/productos/torpedo-uruguayo-cobre-negro-2.jpg","fotos/productos/torpedo-uruguayo-cobre-negro-1.jpg"] },
+      { "nombre": "Marrón", "precio": 70000, "stock": 1, "fotos": ["fotos/productos/torpedo-uruguayo-cobre-marron-2.jpg","fotos/productos/torpedo-uruguayo-cobre-marron-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Torpedo uruguayo",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 70000, "stock": 1, "fotos": ["fotos/productos/torpedo-uruguayo-negro-2.jpg","fotos/productos/torpedo-uruguayo-negro-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Criollo torpedo uruguayo premium",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Suela", "precio": 110000, "stock": 1, "fotos": ["fotos/productos/criollo-torpedo-uruguayo-premium-suela-2.jpg","fotos/productos/criollo-torpedo-uruguayo-premium-suela-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Torpedo orfebrería",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Marrón", "precio": 89000, "stock": 1, "fotos": ["fotos/productos/torpedo-orfebreria-marron-2.jpg","fotos/productos/torpedo-orfebreria-marron-1.jpg"] },
+      { "nombre": "Negro", "precio": 89000, "stock": 1, "fotos": ["fotos/productos/torpedo-orfebreria-negro-2.jpg","fotos/productos/torpedo-orfebreria-negro-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Camionero volcado al lacre cobre",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 59000, "stock": 2 }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Camionero volcado lacre",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 59000, "stock": 1 }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Imperial criollo",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Marrón", "precio": 32000, "stock": 2, "fotos": ["fotos/productos/imperial-criollo-marron-2.jpg","fotos/productos/imperial-criollo-marron-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Imperial criollo base de acero",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Marrón", "precio": 32000, "stock": 2, "fotos": ["fotos/productos/imperial-criollo-base-de-acero-marron-2.jpg","fotos/productos/imperial-criollo-base-de-acero-marron-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Mate imperial acero",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 35200, "stock": 0 },
+      { "nombre": "Borravino", "precio": 35200, "stock": 2, "fotos": ["fotos/productos/mate-imperial-acero-borravino-2.jpg","fotos/productos/mate-imperial-acero-borravino-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Imperial animal print",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Animal print", "precio": 47300, "stock": 2, "fotos": ["fotos/productos/imperial-animal-print-animal-print-2.jpg","fotos/productos/imperial-animal-print-animal-print-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Imperial premium avejentado",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Avejentado", "precio": 78760, "stock": 1, "fotos": ["fotos/productos/imperial-premium-avejentado-avejentado-2.jpg","fotos/productos/imperial-premium-avejentado-avejentado-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Imperial premium",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 57860, "stock": 3, "fotos": ["fotos/productos/imperial-premium-negro-2.jpg","fotos/productos/imperial-premium-negro-1.jpg"] },
+      { "nombre": "Borravino", "precio": 57860, "stock": 1, "fotos": ["fotos/productos/imperial-premium-borravino-2.jpg","fotos/productos/imperial-premium-borravino-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Imperial pelitos",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Marrón", "precio": 49940, "stock": 1, "fotos": ["fotos/productos/imperial-pelitos-marron-2.jpg","fotos/productos/imperial-pelitos-marron-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Imperial croco cincelado",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 43560, "stock": 1, "fotos": ["fotos/productos/imperial-croco-cincelado-negro-2.jpg","fotos/productos/imperial-croco-cincelado-negro-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Imperial cincelado",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 41360, "stock": 1, "fotos": ["fotos/productos/imperial-cincelado-negro-2.jpg","fotos/productos/imperial-cincelado-negro-1.jpg"] },
+      { "nombre": "Borravino", "precio": 41360, "stock": 1, "fotos": ["fotos/productos/imperial-cincelado-borravino-2.jpg","fotos/productos/imperial-cincelado-borravino-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Imperial Roma liso",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 57860, "stock": 2, "fotos": ["fotos/productos/imperial-roma-liso-negro-2.jpg","fotos/productos/imperial-roma-liso-negro-1.jpg"] },
+      { "nombre": "Borravino", "precio": 57860, "stock": 4, "fotos": ["fotos/productos/imperial-roma-liso-borravino-2.jpg","fotos/productos/imperial-roma-liso-borravino-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Camionero",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 25300, "stock": 0 },
+      { "nombre": "Chocolate", "precio": 25300, "stock": 1, "fotos": ["fotos/productos/camionero-chocolate-2.jpg","fotos/productos/camionero-chocolate-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Camionero labrado",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 34760, "stock": 2, "fotos": ["fotos/productos/camionero-labrado-negro-2.jpg","fotos/productos/camionero-labrado-negro-1.jpg"] },
+      { "nombre": "Borravino", "precio": 34760, "stock": 0, "fotos": ["fotos/productos/camionero-labrado-borravino-2.jpg","fotos/productos/camionero-labrado-borravino-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Camionero base bolita",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Borravino", "precio": 43560, "stock": 1, "fotos": ["fotos/productos/camionero-base-bolita-borravino-2.jpg","fotos/productos/camionero-base-bolita-borravino-1.jpg"] },
+      { "nombre": "Negro", "precio": 43560, "stock": 0 }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Camionero volcado liso",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 38500, "stock": 1 },
+      { "nombre": "Borravino", "precio": 38500, "stock": 0 }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Camionero volcado cincelado",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 42900, "stock": 1 },
+      { "nombre": "Borravino", "precio": 42900, "stock": 1 }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Imperial alpaca",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 39160, "stock": 0 },
+      { "nombre": "Borravino", "precio": 39160, "stock": 3, "fotos": ["fotos/productos/imperial-alpaca-borravino-2.jpg","fotos/productos/imperial-alpaca-borravino-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Camionero pampa",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Suela/negro", "precio": 25300, "stock": 2, "fotos": ["fotos/productos/camionero-pampa-suela-negro-3.jpg","fotos/productos/camionero-pampa-suela-negro-2.jpg","fotos/productos/camionero-pampa-suela-negro-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Torpedo liso",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 39160, "stock": 2, "fotos": ["fotos/productos/torpedo-liso-negro-2.jpg","fotos/productos/torpedo-liso-negro-1.jpg"] },
+      { "nombre": "Borravino", "precio": 39160, "stock": 1, "fotos": ["fotos/productos/torpedo-liso-borravino-2.jpg","fotos/productos/torpedo-liso-borravino-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Torpedo cincelado",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 41360, "stock": 4, "fotos": ["fotos/productos/torpedo-cincelado-negro-4.jpg","fotos/productos/torpedo-cincelado-negro-3.jpg","fotos/productos/torpedo-cincelado-negro-2.jpg","fotos/productos/torpedo-cincelado-negro-1.jpg"] },
+      { "nombre": "Borravino", "precio": 41360, "stock": 1, "fotos": ["fotos/productos/torpedo-cincelado-borravino-2.jpg","fotos/productos/torpedo-cincelado-borravino-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Torpedo base bolita cincelado",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 53020, "stock": 0 },
+      { "nombre": "Borravino", "precio": 53020, "stock": 2, "fotos": ["fotos/productos/torpedo-base-bolita-cincelado-borravino-2.jpg","fotos/productos/torpedo-base-bolita-cincelado-borravino-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Torpedo uruguayo premium",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 64900, "stock": 2 }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Torpedo repujado cincelado",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 49940, "stock": 2, "fotos": ["fotos/productos/torpedo-repujado-cincelado-negro-4.jpg","fotos/productos/torpedo-repujado-cincelado-negro-3.jpg","fotos/productos/torpedo-repujado-cincelado-negro-2.jpg","fotos/productos/torpedo-repujado-cincelado-negro-1.jpg"] },
+      { "nombre": "Borravino", "precio": 49940, "stock": 1, "fotos": ["fotos/productos/torpedo-repujado-cincelado-borravino-2.jpg","fotos/productos/torpedo-repujado-cincelado-borravino-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Torpedo base bolita liso",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 50820, "stock": 1, "fotos": ["fotos/productos/torpedo-base-bolita-liso-negro-2.jpg","fotos/productos/torpedo-base-bolita-liso-negro-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Camionero de algarrobo laqueado",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Madera", "precio": 15400, "stock": 3, "fotos": ["fotos/productos/camionero-de-algarrobo-laqueado-madera-2.jpg","fotos/productos/camionero-de-algarrobo-laqueado-madera-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Imperial algarrobo laqueado",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Madera", "precio": 22000, "stock": 3, "fotos": ["fotos/productos/imperial-algarrobo-laqueado-madera-2.jpg","fotos/productos/imperial-algarrobo-laqueado-madera-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Sol de mayo",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Madera", "precio": 44000, "stock": 1, "fotos": ["fotos/productos/sol-de-mayo-madera-2.jpg","fotos/productos/sol-de-mayo-madera-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Criollo",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Marrón", "precio": 18920, "stock": 5, "fotos": ["fotos/productos/criollo-marron-2.jpg","fotos/productos/criollo-marron-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Coquito",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Marrón", "precio": 19800, "stock": 3, "fotos": ["fotos/productos/coquito-marron-2.jpg","fotos/productos/coquito-marron-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Criollo base y virola acero",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Marrón", "precio": 30800, "stock": 1, "fotos": ["fotos/productos/criollo-base-y-virola-acero-marron-2.jpg","fotos/productos/criollo-base-y-virola-acero-marron-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Galleta",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Marrón", "precio": 26400, "stock": 4, "fotos": ["fotos/productos/galleta-marron-2.jpg","fotos/productos/galleta-marron-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Imperial base bolita liso",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Borravino", "precio": 49720, "stock": 1, "fotos": ["fotos/productos/imperial-base-bolita-liso-borravino-2.jpg","fotos/productos/imperial-base-bolita-liso-borravino-1.jpg"] },
+      { "nombre": "Negro", "precio": 49720, "stock": 1, "fotos": ["fotos/productos/imperial-base-bolita-liso-negro-2.jpg","fotos/productos/imperial-base-bolita-liso-negro-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Piedra mini",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Variados", "precio": 72600, "stock": 5, "fotos": ["fotos/productos/piedra-mini-variados-6.jpg","fotos/productos/piedra-mini-variados-5.jpg","fotos/productos/piedra-mini-variados-4.jpg","fotos/productos/piedra-mini-variados-3.jpg","fotos/productos/piedra-mini-variados-2.jpg","fotos/productos/piedra-mini-variados-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Piedra vaso",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Variados", "precio": 81400, "stock": 1, "fotos": ["fotos/productos/piedra-vaso-variados-4.jpg","fotos/productos/piedra-vaso-variados-3.jpg","fotos/productos/piedra-vaso-variados-2.jpg","fotos/productos/piedra-vaso-variados-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Imperial base bolita cincelado",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Negro", "precio": 51920, "stock": 2, "fotos": ["fotos/productos/imperial-base-bolita-cincelado-negro-2.jpg","fotos/productos/imperial-base-bolita-cincelado-negro-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Imperial base bolita crudo",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Crudo", "precio": 62700, "stock": 4, "fotos": ["fotos/productos/imperial-base-bolita-crudo-crudo-4.jpg","fotos/productos/imperial-base-bolita-crudo-crudo-3.jpg","fotos/productos/imperial-base-bolita-crudo-crudo-2.jpg","fotos/productos/imperial-base-bolita-crudo-crudo-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Imperial base bolita animal print",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Animal print", "precio": 56980, "stock": 4, "fotos": ["fotos/productos/imperial-base-bolita-animal-print-animal-print-2.jpg","fotos/productos/imperial-base-bolita-animal-print-animal-print-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Imperial blanco",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Blanco", "precio": 39600, "stock": 2, "fotos": ["fotos/productos/imperial-blanco-blanco-2.jpg","fotos/productos/imperial-blanco-blanco-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Galleta forrado",
+    "categoria": "mates",
+    "precio": 41800,
+    "stock": 2,
+    "descripcion": "",
+    "fotos": ["fotos/productos/galleta-forrado-2.jpg","fotos/productos/galleta-forrado-1.jpg"]
+  },
+  {
+    "nombre": "Imperial crudo",
+    "categoria": "mates",
+    "variantes": [
+      { "nombre": "Crudo", "precio": 52800, "stock": 1, "fotos": ["fotos/productos/imperial-crudo-crudo-2.jpg","fotos/productos/imperial-crudo-crudo-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Bombillón aro de cobre",
+    "categoria": "bombillas",
+    "variantes": [
+      { "nombre": "Cobre", "precio": 33000, "stock": 3, "fotos": ["fotos/productos/bombillon-aro-de-cobre-cobre-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Bombillón Full cobre",
+    "categoria": "bombillas",
+    "variantes": [
+      { "nombre": "Cobre", "precio": 36000, "stock": 2, "fotos": ["fotos/productos/bombillon-full-cobre-cobre-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Bombilla acero pico de bronce",
+    "categoria": "bombillas",
+    "precio": 7000,
+    "stock": 0,
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Bombilla acero",
+    "categoria": "bombillas",
+    "precio": 7000,
+    "stock": 0,
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Bombilla acero cincelada",
+    "categoria": "bombillas",
+    "precio": 6050,
+    "stock": 0,
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Bombilla alpaca",
+    "categoria": "bombillas",
+    "variantes": [
+      { "nombre": "Combinado", "precio": 24200, "stock": 1 },
+      { "nombre": "Alpaca", "precio": 24200, "stock": 1 }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Bombillón cobre",
+    "categoria": "bombillas",
+    "variantes": [
+      { "nombre": "Cobre", "precio": 35200, "stock": 2, "fotos": ["fotos/productos/bombillon-cobre-cobre-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Bombillón alpaca aro de bronce",
+    "categoria": "bombillas",
+    "variantes": [
+      { "nombre": "Alpaca/cobre", "precio": 34100, "stock": 3 }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Bombillón full alpaca",
+    "categoria": "bombillas",
+    "variantes": [
+      { "nombre": "Alpaca", "precio": 34100, "stock": 3, "fotos": ["fotos/productos/bombillon-full-alpaca-alpaca-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Bombillón pico cincelado",
+    "categoria": "bombillas",
+    "variantes": [
+      { "nombre": "Bronce", "precio": 30800, "stock": 1 }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Bombillón combinado",
+    "categoria": "bombillas",
+    "variantes": [
+      { "nombre": "Alpaca/bronce", "precio": 34100, "stock": 0 }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Bombillón mini",
+    "categoria": "bombillas",
+    "variantes": [
+      { "nombre": "Alpaca", "precio": 26400, "stock": 4, "fotos": ["fotos/productos/bombillon-mini-alpaca-2.jpg","fotos/productos/bombillon-mini-alpaca-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Bombillón curvo",
+    "categoria": "bombillas",
+    "variantes": [
+      { "nombre": "Alpaca/bronce", "precio": 35200, "stock": 1 }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Bombillón rey",
+    "categoria": "bombillas",
+    "variantes": [
+      { "nombre": "Alpaca/bronce", "precio": 38500, "stock": 1, "fotos": ["fotos/productos/bombillon-rey-alpaca-bronce-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Bombilla premium",
+    "categoria": "bombillas",
+    "variantes": [
+      { "nombre": "Alpaca/bronce", "precio": 30800, "stock": 1, "fotos": ["fotos/productos/bombilla-premium-alpaca-bronce-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Termo Mate System con mate",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Negro", "precio": 47000, "stock": 1, "fotos": ["fotos/productos/termo-mate-system-con-mate-negro-1.jpg"] },
+      { "nombre": "Cobre", "precio": 47000, "stock": 1, "fotos": ["fotos/productos/termo-mate-system-con-mate-cobre-2.jpg","fotos/productos/termo-mate-system-con-mate-cobre-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Termo tereré paraguayo",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Rosa", "precio": 60000, "stock": 1, "fotos": ["fotos/productos/termo-terere-paraguayo-rosa-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Mate listo 750",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Negro", "precio": 32000, "stock": 1, "fotos": ["fotos/productos/mate-listo-750-negro-1.jpg"] },
+      { "nombre": "Rosa", "precio": 32000, "stock": 1, "fotos": ["fotos/productos/mate-listo-750-rosa-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Mate listo premium",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Rosa", "precio": 15000, "stock": 1, "fotos": ["fotos/productos/mate-listo-premium-rosa-2.jpg","fotos/productos/mate-listo-premium-rosa-1.jpg"] },
+      { "nombre": "Gris", "precio": 32000, "stock": 1, "fotos": ["fotos/productos/mate-listo-premium-gris-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Termo media manija con mate",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Rosa", "precio": 36000, "stock": 1, "fotos": ["fotos/productos/termo-media-manija-con-mate-rosa-1.jpg"] },
+      { "nombre": "Blanco", "precio": 36000, "stock": 1, "fotos": ["fotos/productos/termo-media-manija-con-mate-blanco-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Termo tereré",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Celeste", "precio": 51000, "stock": 1, "fotos": ["fotos/productos/termo-terere-celeste-1.jpg"] },
+      { "nombre": "Rosa", "precio": 51000, "stock": 1, "fotos": ["fotos/productos/termo-terere-rosa-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Matera cuadrada animal print",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Animal print", "precio": 82000, "stock": 2, "fotos": ["fotos/productos/matera-cuadrada-animal-print-animal-print-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Matera ovalada animal print",
+    "categoria": "termos",
+    "precio": 82000,
+    "stock": 1,
+    "descripcion": "",
+    "fotos": ["fotos/productos/matera-ovalada-animal-print-1.jpg"]
+  },
+  {
+    "nombre": "Porta mate auto",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Negro", "precio": 19800, "stock": 0 },
+      { "nombre": "Borravino", "precio": 19800, "stock": 1 }
+    ],
+    "descripcion": "",
+    "fotos": ["fotos/productos/porta-mate-auto-1.jpg"]
+  },
+  {
+    "nombre": "Matera cuadrada",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Negro", "precio": 44000, "stock": 0, "fotos": ["fotos/productos/matera-cuadrada-negro-1.jpg"] },
+      { "nombre": "Borravino", "precio": 44000, "stock": 2, "fotos": ["fotos/productos/matera-cuadrada-borravino-1.jpg"] },
+      { "nombre": "Suela", "precio": 44000, "stock": 1, "fotos": ["fotos/productos/matera-cuadrada-suela-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Matera cuadrada sol de mayo",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Negro", "precio": 44000, "stock": 0, "fotos": ["fotos/productos/matera-cuadrada-sol-de-mayo-negro-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Matera cuadrada flores",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Borravino", "precio": 44000, "stock": 0, "fotos": ["fotos/productos/matera-cuadrada-flores-borravino-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Matera ovalada Stanley",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Negro", "precio": 57200, "stock": 3, "fotos": ["fotos/productos/matera-ovalada-stanley-negro-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Matera ovalada",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Borravino", "precio": 57200, "stock": 1, "fotos": ["fotos/productos/matera-ovalada-borravino-2.jpg","fotos/productos/matera-ovalada-borravino-1.jpg"] },
+      { "nombre": "Negro", "precio": 44000, "stock": 2, "fotos": ["fotos/productos/matera-ovalada-negro-1.jpg"] },
+      { "nombre": "Suela", "precio": 44000, "stock": 1, "fotos": ["fotos/productos/matera-ovalada-suela-2.jpg","fotos/productos/matera-ovalada-suela-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Matera pelitos",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Marrón", "precio": 77000, "stock": 1, "fotos": ["fotos/productos/matera-pelitos-marron-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Matera símil",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Negro/marrón", "precio": 19800, "stock": 2, "fotos": ["fotos/productos/matera-simil-negro-marron-2.jpg","fotos/productos/matera-simil-negro-marron-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Matera cartera",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Gris/negro", "precio": 22000, "stock": 1, "fotos": ["fotos/productos/matera-cartera-gris-negro-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Matera 2 asas",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Negro, marrón, rosa", "precio": 24200, "stock": 2 }
+    ],
+    "descripcion": "",
+    "fotos": ["fotos/productos/matera-2-asas-1.jpg"]
+  },
+  {
+    "nombre": "Termo bala",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Gris", "precio": 19800, "stock": 2, "fotos": ["fotos/productos/termo-bala-gris-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Termo forrado",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Dorado, negro", "precio": 30800, "stock": 2 }
+    ],
+    "descripcion": "",
+    "fotos": ["fotos/productos/termo-forrado-3.jpg","fotos/productos/termo-forrado-2.jpg","fotos/productos/termo-forrado-1.jpg"]
+  },
+  {
+    "nombre": "Termo media manija",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Negro", "precio": 28600, "stock": 3, "fotos": ["fotos/productos/termo-media-manija-negro-1.jpg"] },
+      { "nombre": "Plateado", "precio": 28600, "stock": 2, "fotos": ["fotos/productos/termo-media-manija-plateado-1.jpg"] },
+      { "nombre": "Blanco", "precio": 28600, "stock": 2 },
+      { "nombre": "Bordo", "precio": 22000, "stock": 1, "fotos": ["fotos/productos/termo-media-manija-bordo-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Termo 500 ml",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Plateado", "precio": 22000, "stock": 1, "fotos": ["fotos/productos/termo-500-ml-plateado-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Termo Mate System",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Negro", "precio": 38500, "stock": 0 }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Mate listo",
+    "categoria": "termos",
+    "variantes": [
+      { "nombre": "Variados", "precio": 28600, "stock": 4, "fotos": ["fotos/productos/mate-listo-variados-4.jpg","fotos/productos/mate-listo-variados-3.jpg","fotos/productos/mate-listo-variados-2.jpg","fotos/productos/mate-listo-variados-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Yerbero de cuero",
+    "categoria": "yerbas",
+    "variantes": [
+      { "nombre": "Marrón", "precio": 60000, "stock": 2, "fotos": ["fotos/productos/yerbero-de-cuero-marron-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Yerbero de cuero animal print",
+    "categoria": "yerbas",
+    "variantes": [
+      { "nombre": "Animal print", "precio": 50000, "stock": 2, "fotos": ["fotos/productos/yerbero-de-cuero-animal-print-animal-print-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Porta plato de cuero",
+    "categoria": "yerbas",
+    "variantes": [
+      { "nombre": "Marrón", "precio": 80000, "stock": 2, "fotos": ["fotos/productos/porta-plato-de-cuero-marron-1.jpg"] }
+    ],
+    "descripcion": "",
+    "fotos": []
+  },
+  {
+    "nombre": "Parrilla",
+    "categoria": "herreria",
+    "precio": 65000,
+    "stock": 1,
+    "descripcion": "",
+    "fotos": ["fotos/productos/parrilla-1-1.jpg"]
+  },
+  {
+    "nombre": "Disco mini",
+    "categoria": "herreria",
+    "precio": 56000,
+    "stock": 1,
+    "descripcion": "",
+    "fotos": ["fotos/productos/disco-mini-1.jpg"]
+  },
+  {
+    "nombre": "Disco grande",
+    "categoria": "herreria",
+    "precio": 91000,
+    "stock": 1,
+    "descripcion": "",
+    "fotos": ["fotos/productos/disco-grande-1.jpg"]
+  },
+  {
+    "nombre": "Plancheta",
+    "categoria": "herreria",
+    "precio": 65000,
+    "stock": 2,
+    "descripcion": "",
+    "fotos": ["fotos/productos/plancheta-2.jpg","fotos/productos/plancheta-1.jpg"]
+  },
+  {
+    "nombre": "Bracero",
+    "categoria": "herreria",
+    "precio": 37000,
+    "stock": 2,
+    "descripcion": "",
+    "fotos": ["fotos/productos/bracero-1.jpg"]
+  }
+]
